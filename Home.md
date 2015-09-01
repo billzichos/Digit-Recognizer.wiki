@@ -4,3 +4,6 @@ Welcome to the Digit-Recognizer wiki!
 
 ##Python
 https://beta.oreilly.com/learning/an-illustrated-introduction-to-the-t-sne-algorithm
+
+##R
+https://cran.r-project.org/web/packages/tsne/
